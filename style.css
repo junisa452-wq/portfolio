@@ -1,0 +1,227 @@
+/* ================= GLOBAL STYLES ================= */
+*{
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 0;
+    margin: 0;
+    font-size: 18px;
+    scroll-behavior: smooth;
+}
+
+@keyframes rotate{
+    from{transform: rotate(0);}
+    to{transform: rotate(360deg);}
+}
+
+body {
+    background: #ebebeb;
+    color: #141414;
+    transition: 0.5s;
+    line-height: 1.6;
+    height: 100vh;
+}
+
+header {
+    background: #12191b;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background-color: #144;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    padding: 3px 5px;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    background: #00c70a;
+    color: #144;
+    box-shadow: 0 0 10px #fff;
+}
+
+/* ================= HERO ================= */
+.hero {
+    background: linear-gradient(376deg, #114444, #00c70a);
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero img{
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    animation: rotate 4s infinite;
+}
+
+.hero h1 {
+    font-size: 3em;
+}
+
+.hero button {
+    padding: 8px px;
+    border: none;
+    background: rgb(230, 208, 10);
+    color: #000000;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+
+section {
+    padding: 20px;
+    text-align: center;
+}
+
+section h2{
+    font-size: 30px;
+    color: #144;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: auto;
+    gap: 20px;
+}
+
+.admin{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-color: #144;
+    color: #ffffffff;
+    padding: 20px;
+}
+
+.admin h2{
+    color: #00c70a;
+    border-bottom: 2px solid #00c70a;
+}
+
+.admin a{
+    color: #49dddd;
+}
+
+@media (max-width: 600px){
+    body{
+        font-size: 14px;
+    }
+
+    section h2{
+    font-size: 25px;
+    color: #144;
+}
+    
+    .container{
+        flex-direction: column;
+    }
+
+    .card{
+        font-size: 11px;
+    }
+}
+
+.card {
+    background: #191a1a;
+    color: #f5f8eb;
+    padding: 10px;
+    margin: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px #0000001a;
+    transition: 0.5s;
+}
+
+.card:hover{
+    transform: translateY(10px);
+    box-shadow: 0 0 10px #ff0000, 0 0 25px #640164;
+}
+
+
+/* ================= DASHBOARD ================= */
+.dashboard {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dashboard a{
+    color: #00c70a;
+}
+
+.sidebar {
+    width: 200px;
+    background: #333;
+    color: white;
+    height: fit-content;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar ul li {
+    padding: 15px;
+    border-bottom: 1px solid #444;
+}
+
+.main {
+    flex: 1;
+    padding: 20px;
+}
+
+/* ================= FORM ================= */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+form input, form textarea {
+    margin: 10px 0;
+    padding: 10px;
+    background-color: #00c70a;
+    color: #000000;
+    transition: 0.4s;
+}
+
+form input:focus, form textarea:focus{
+    background-color: #144;
+    color: #00c70a;
+}
+
+form button {
+    background: #144;
+    color: white;
+    padding: 10px;
+    border: none;
+}
+
+form button:hover{
+    background-color: #fff;
+    color: #144;
+    box-shadow: inset 0 0 10px #144;
+}
+
+footer {
+    background: #144;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
